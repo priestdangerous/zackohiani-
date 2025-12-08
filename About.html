@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Zack Ohiani and Affan Nig Ltd</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+    :root { --blue: #0B1D51; --orange: #FF6200; --light: #f8f9fa; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',sans-serif; padding-top:80px; line-height:1.6; color:#333; }
+    header { background:var(--blue); color:white; position:fixed; width:100%; top:0; z-index:1000; box-shadow:0 4px 10px rgba(0,0,0,0.2); }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 5%; }
+    .logo img { height:60px; }
+    .nav-links a { color:white; text-decoration:none; font-weight:600; margin:0 1rem; position:relative; }
+    .nav-links a:hover, .nav-links a.active { color:var(--orange); }
+    .nav-links a.active::after { content:''; position:absolute; bottom:-8px; left:0; width:100%; height:3px; background:var(--orange); }
+    .mobile-menu { display:none; cursor:pointer; font-size:1.8rem; }
+    section { padding:6rem 5%; text-align:center; }
+    h2 { font-size:2.8rem; color:var(--blue); margin-bottom:2rem; position:relative; }
+    h2::after { content:''; width:80px; height:4px; background:var(--orange); display:block; margin:1rem auto; }
+    .card { background:white; padding:2rem; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.1); }
+    .whatsapp-float { position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:34px; box-shadow:0 4px 15px rgba(0,0,0,0.4); z-index:1000; }
+    footer { background:var(--blue); color:white; text-align:center; padding:2rem; }
+    @media (max-width:768px){ .nav-links { display:none; position:fixed; top:80px; left:0; width:100%; background:var(--blue); flex-direction:column; padding:2rem 0; } .nav-links.active { display:flex; } .mobile-menu { display:block; } }
+  </style>
+</head>
+<body>
+  <a href="https://wa.me/2347035738637" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo"><img src="img/logo -zack.png.jpg" alt="Logo"></a>
+      <div class="mobile-menu" onclick="document.querySelector('.nav-links').classList.toggle('active')"><i class="fas fa-bars"></i></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="ceo.html">CEO</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p style="max-width:900px;margin:0 auto 3rem;font-size:1.2rem;">
+      Incorporated on 20th March 2024, ZACK OHIANI AND AFFAN NIG LIMITED is a privately owned, fully indigenous company registered under the Corporate Affairs Commission. Known for its professionalism, reliability, and high-quality performance, the company specializes in general contracting and a wide range of construction services including buildings, roads, bridges, dams, and real estate development. It also handles property management, facility management, cleaning services, and related support operations. With a strong focus on technical and managerial excellence, the company is committed to delivering timely, cost-effective, and top-standard services, supported by strict quality management systems that ensure customer satisfaction.
+    </p>
+
+    <div style="background:var(--light);margin-top:5rem;padding:4rem 0;">
+      <h2>Mission & Vision</h2>
+      <div style="max-width:1000px;margin:0 auto;" class="card">
+        <div style="text-align:left;">
+          <h3 style="color:var(--orange);"><i class="fas fa-bullseye"></i> MISSION STATEMENT</h3>
+          <p>Our mission is to always deliver cost-effective services in the area of procurement and total quality management to all our clients. In order to reach and maintain our objective, we will invest in ways that will pay off in competitive advantages for our customers.</p>
+          
+          <h3 style="color:var(--orange);margin:2rem 0 1rem;"><i class="fas fa-check-circle"></i> OBJECTIVE</h3>
+          <p>Our objective is to manage and minimize any customer complaints to obtain full customer satisfaction and to maintain the good reputation of services offered by our company.</p>
+          
+          <h3 style="color:var(--orange);margin:2rem 0 1rem;"><i class="fas fa-eye"></i> OUR VISION</h3>
+          <p>Our vision is to abide by our mission applying the following principles:</p>
+          <ul style="margin-left:1.5rem;margin-top:0.5rem;">
+            <li>Ensuring the highest quality of service at all times.</li>
+            <li>Setting goals and objectives and meeting them.</li>
+            <li>Cost-effective and timely completion of projects.</li>
+            <li>Proactive and swift adoption to changes.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><p>© 2025 Zack Ohiani and Affan Nig Limited</p></footer>
+</body>
+</html>

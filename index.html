@@ -3,158 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="Zack Ohiani and Affan Nig Limited - Construction, Civil Engineering, Real Estate, General Contracts & Supplies in Abuja, Nigeria"/>
-  <title>Zack Ohiani and Affan Nig Ltd | Construction & Real Estate | Abuja</title>
+  <title>Zack Ohiani and Affan Nig Ltd | Construction Experts</title>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
   <style>
-    :root {
-      --blue: #0B1D51;
-      --orange: #FF6200;
-      --light: #f8f9fa;
-    }
+    :root { --blue: #0B1D51; --orange: #FF6200; }
     * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family:'Segoe UI',sans-serif; line-height:1.6; color:#333; }
-    header {
-      background:var(--blue); color:white; position:fixed; width:100%; top:0; z-index:1000;
-      box-shadow:0 2px 10px rgba(0,0,0,0.2);
-    }
+    body { font-family:'Segoe UI',sans-serif; padding-top:80px; }
+    header { background:var(--blue); color:white; position:fixed; width:100%; top:0; z-index:1000; box-shadow:0 4px 10px rgba(0,0,0,0.2); }
     nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 5%; }
-    .logo { font-size:2rem; font-weight:900; }
-    .logo span { color:var(--orange); }
-    .nav-links { display:flex; gap:2rem; }
-    .nav-links a { color:white; text-decoration:none; font-weight:600; }
-    .nav-links a:hover { color:var(--orange); }
-    .mobile-menu { display:none; font-size:1.8rem; cursor:pointer; }
-
-    .hero {
-      background: linear-gradient(rgba(11,29,81,0.8),rgba(11,29,81,0.8)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2000') center/cover;
-      height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; color:white;
-    }
-    .hero h1 { font-size:4rem; margin-bottom:1rem; }
-    .hero p { font-size:1.5rem; margin-bottom:2rem; max-width:800px; }
-    .btn { background:var(--orange); color:white; padding:1rem 2rem; border:none; border-radius:5px; font-size:1.2rem; cursor:pointer; }
-    .btn:hover { background:#e05500; }
-
-    section { padding:5rem 5%; }
-    h2 { font-size:2.8rem; text-align:center; margin-bottom:3rem; color:var(--blue); }
-    .services-grid, .projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; }
-    .card {
-      background:white; border-radius:10px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.1);
-      transition:0.3s;
-    }
-    .card:hover { transform:translateY(-10px); }
-    .card img { width:100%; height:200px; object-fit:cover; }
-    .card-body { padding:1.5rem; }
-    .card h3 { color:var(--blue); margin-bottom:1rem; }
-
-    .about, .contact { background:var(--light); }
-    .contact-info { text-align:center; font-size:1.3rem; }
-    .contact-info i { color:var(--orange); margin-right:10px; }
-
-    footer {
-      background:var(--blue); color:white; text-align:center; padding:3rem;
-    }
-    .whatsapp-float {
-      position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px;
-      border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px;
-      box-shadow:0 4px 10px rgba(0,0,0,0.3); z-index:1000;
-    }
-
-    @media (max-width:768px) {
-      .nav-links { display:none; position:fixed; top:70px; left:0; width:100%; background:var(--blue); flex-direction:column; padding:2rem 0; }
+    .logo img { height:60px; }
+    .nav-links a { color:white; text-decoration:none; font-weight:600; margin:0 1rem; position:relative; }
+    .nav-links a:hover, .nav-links a.active { color:var(--orange); }
+    .nav-links a.active::after { content:''; position:absolute; bottom:-8px; left:0; width:100%; height:3px; background:var(--orange); }
+    .mobile-menu { display:none; cursor:pointer; font-size:1.8rem; }
+    .hero { background: linear-gradient(rgba(11,29,81,0.9),rgba(11,29,81,0.9)), url('https://images.unsplash.com/photo-1486406146922-8c0c6a92e3ed?q=80&w=2000') center/cover; height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; color:white; }
+    .hero h1 { font-size:3.8rem; text-shadow:0 3px 10px rgba(0,0,0,0.6); }
+    .btn { background:var(--orange); color:white; padding:1rem 2.5rem; border:none; border-radius:5px; font-size:1.2-bold; cursor:pointer; transition:0.3s; }
+    .btn:hover { background:#e05500; transform:scale(1.05); }
+    .whatsapp-float { position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:34px; box-shadow:0 4px 15px rgba(0,0,0,0.4); z-index:1000; }
+    footer { background:var(--blue); color:white; text-align:center; padding:2rem; }
+    @media (max-width:768px){
+      .nav-links { display:none; position:fixed; top:80px; left:0; width:100%; background:var(--blue); flex-direction:column; padding:2rem 0; text-align:center; }
       .nav-links.active { display:flex; }
       .mobile-menu { display:block; }
-      .hero h1 { font-size:2.8rem; }
+      .hero h1 { font-size:2.5rem; }
     }
   </style>
 </head>
 <body>
- 
-  <a href="https://wa.me/2348033148993" class="whatsapp-float" target="_blank">
-    <i class="fab fa-whatsapp"></i>
-  </a>
+  <a href="https://wa.me/2347035738637" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
 
   <header>
     <nav>
-      <div class="logo">ZACK<span>OHIANI</span></div>
-      <div class="mobile-menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
-        <i class="fas fa-bars"></i>
-      </div>
+      <a href="index.html" class="logo"><img src="img/logo -zack.png.jpg" alt="Logo"></a>
+      <div class="mobile-menu" onclick="document.querySelector('.nav-links').classList.toggle('active')"><i class="fas fa-bars"></i></div>
       <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="ceo.html">CEO</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
       </div>
     </nav>
   </header>
 
-  <section id="home" class="hero">
+  <section class="hero">
     <div>
       <h1>ZACK OHIANI AND AFFAN NIG LIMITED</h1>
-      <p>RC: 7409822 | Excellence in Construction, Real Estate & General Contracts</p>
-      <button class="btn" onclick="location.href='#contact'">Get A Quote</button>
+      <p>RC: 7409822 | Excellence in Construction, Renovation & General Contracts</p>
+      <br>
+      <br>
+      <a href="contact.html" class="btn">Contact Us </a>
     </div>
   </section>
 
-  <section id="about" class="about">
-    <h2>About Us</h2>
-    <p style="max-width:900px;margin:0 auto;font-size:1.2rem;text-align:center;">
-      Incorporated on 20th March 2024, Zack Ohiani and Affan Nig Limited is a fully indigenous Nigerian company 
-      delivering international-standard services in construction, civil engineering, real estate management, 
-      general contracting, agricultural services and supplies across Nigeria.
-    </p>
-  </section>
-
-  <section id="services">
-    <h2>Our Services</h2>
-    <div class="services-grid">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800" alt="Construction"/>
-        <div class="card-body">
-          <h3>Building & Road Construction</h3>
-          <p>Civil engineering works, structural developments, drainage systems</p>
-        </div>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800" alt="Real Estate"/>
-        <div class="card-body">
-          <h3>Real Estate Management</h3>
-          <p>Property development, facility management, renovation & maintenance</p>
-        </div>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=800" alt="Supplies"/>
-        <div class="card-body">
-          <h3>General Supplies & Procurement</h3>
-          <p>Building materials, office furniture, security equipment, agricultural inputs</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects" class="about">
-    <h2>Our Projects</h2>
-    <div class="projects-grid">
-      <img src="https://images.unsplash.com/photo-1541888946425-d81bb1921775?q=80&w=800" alt="Project 1"/>
-      <img src="https://images.unsplash.com/photo-1504309092620-4d0ec72642c6?q=80&w=800" alt="Project 2"/>
-      <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=800" alt="Project 3"/>
-    </div>
-  </section>
-
-  <section id="contact" class="contact">
-    <h2>Contact Us</h2>
-    <div class="contact-info">
-      <p><i class="fas fa-map-marker-alt"></i> No. 6, Oyo Street, Area 2, Garki, FCT Abuja</p>
-      <p><i class="fas fa-phone"></i> 08033148993 | 08029132452</p>
-      <p><i class="fas fa-envelope"></i> info@zackohiani.com.ng</p>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 ZACK OHIANI AND AFFAN NIG LIMITED | RC: 7409822 | All Rights Reserved</p>
-  </footer>
-
+  <footer><p>© 2025 Zack Ohiani and Affan Nig Limited | All Rights Reserved</p></footer>
 </body>
 </html>
